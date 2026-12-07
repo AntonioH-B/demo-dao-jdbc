@@ -8,6 +8,7 @@ import model.entities.Seller;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
+import java.util.Date;
 import java.util.List;
 
 public class Main {
@@ -33,6 +34,11 @@ public class Main {
         for (Seller obj : list) {
             IO.println(obj);
         }
+
+        IO.println("\n==== TEST 4: seller insert ====");
+        Seller newSeller = new Seller(null, "Greg", "Greg@gmail.com", new Date(), 4000.0, new Department(1, null));
+        sellerDao.insert(newSeller);
+        IO.println("Inserted! New id = " + newSeller.getId());
 
     }
 }
