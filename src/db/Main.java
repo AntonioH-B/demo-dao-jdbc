@@ -10,6 +10,7 @@ import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
+import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) throws ParseException {
@@ -45,6 +46,14 @@ public class Main {
         seller.setName("Martha Waine");
         sellerDao.update(seller);
         IO.println("Update completed");
+
+        IO.println("\n==== TEST 6: seller delete ====");
+        Scanner sc = new Scanner(System.in);
+        IO.println("Enter id for delete test");
+        int i = sc.nextInt();
+        sellerDao.deleteById(i);
+        IO.println("Delete completed");
+        sc.close();
 
     }
 }
