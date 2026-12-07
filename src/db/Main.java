@@ -1,6 +1,7 @@
 package db;
 
 import model.dao.DaoFactory;
+import model.dao.DepartmentDao;
 import model.dao.SellerDao;
 import model.entities.Department;
 import model.entities.Seller;
@@ -18,6 +19,7 @@ public class Main {
         SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy");
 
         SellerDao sellerDao = DaoFactory.createSellerDao();
+        DepartmentDao departmentDao = DaoFactory.createDepartmentDao();
 
         IO.println("==== TEST 1: seller finById ====");
 
@@ -54,6 +56,12 @@ public class Main {
         sellerDao.deleteById(i);
         IO.println("Delete completed");
         sc.close();
+
+        IO.println("\n==== TEST 1: department insert ====");
+        Department department = new Department(null, "Fridges");
+        departmentDao.insert(department);
+        IO.println("Inserted! New id = " + department.getId());
+
 
     }
 }
