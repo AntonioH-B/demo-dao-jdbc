@@ -13,12 +13,9 @@ public class Main {
 
         SimpleDateFormat sdf = new SimpleDateFormat("dd/MM/yyyy");
 
-        Department obj = new Department(1, "Books");
-        IO.println(obj);
-
         SellerDao sellerDao = DaoFactory.createSellerDao();
 
-        Seller seller = new Seller(1, "João", "Joao@gmail.com", sdf.parse("12/09/2000"), 3000.0, obj);
+        Seller seller = sellerDao.findById(3);
         IO.println(seller);
 
     }
