@@ -15,6 +15,8 @@ public class Main {
 
         SellerDao sellerDao = DaoFactory.createSellerDao();
 
+        IO.println("==== TEST 1: seller finById ====");
+
         Seller seller = sellerDao.findById(3);
         IO.println(seller);
 
