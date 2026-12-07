@@ -90,11 +90,11 @@ public class Seller implements Serializable {
     public String toString() {
         return "Seller{" +
                 "id=" + id +
-                ", \nname='" + name + '\'' +
-                ", \nemail='" + email + '\'' +
-                ", \nbirthDate=" + birthDate +
-                ", \nbaseSalary=" + baseSalary +
-                ", \ndepartment=" + department +
+                ", name='" + name + '\'' +
+                ", email='" + email + '\'' +
+                ", birthDate=" + birthDate +
+                ", baseSalary=" + baseSalary +
+                ", department=" + department +
                 '}';
     }
 }

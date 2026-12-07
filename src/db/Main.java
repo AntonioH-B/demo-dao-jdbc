@@ -7,6 +7,8 @@ import model.entities.Seller;
 
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
+import java.util.ArrayList;
+import java.util.List;
 
 public class Main {
     public static void main(String[] args) throws ParseException {
@@ -19,6 +21,12 @@ public class Main {
 
         Seller seller = sellerDao.findById(3);
         IO.println(seller);
+
+        IO.println("\n==== TEST 2: seller finByDepartment ====");
+        List<Seller> list = sellerDao.findByDepartment(new Department(2, null));
+        for (Seller obj : list) {
+            IO.println(obj);
+        }
 
     }
 }
